@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Internal Chatbot</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f4f7fb;color:#1a273c}
+*{box-sizing:border-box}body{margin:0}header{padding:22px max(24px,5vw);background:white;border-bottom:1px solid #dbe3ed;font-weight:750}main{max-width:650px;margin:60px 32px 100px max(24px,7vw)}h1{font-size:clamp(32px,5vw,48px);line-height:1.14;letter-spacing:-1.6px;margin-bottom:12px}p{line-height:1.7;color:#53647b}.steps{background:white;border:1px solid #dce4ef;border-radius:16px;padding:22px 28px;margin-top:26px}li{padding:5px 0;font-size:14px;color:#384b65}code{font-family:ui-monospace,monospace;font-size:12px;background:#edf2fa;padding:3px 5px;border-radius:4px;overflow-wrap:anywhere}pre{font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;background:#132238;color:#e6efff;padding:18px;border-radius:12px}a{color:#2354cc}@media(max-width:850px){main{margin:30px 20px 120px}}
+</style></head>
+<body><header>Internal Chatbot</header><main>
+<h1>Kiểm tra chatbot nội bộ</h1>
+<p>Widget ở góc dưới trang gửi tin nhắn đến workflow n8n qua gateway này.</p>
+<section class="steps"><strong>Chuẩn bị lần đầu</strong><ol><li>Đăng nhập n8n và import 01-chatbot-direct.json.</li><li>Gắn Gemini API credential và Publish workflow.</li><li>Thử hỏi mã hỗ trợ khẩn cấp của DataPortal-MOCK (dữ liệu giả lập).</li></ol><p>Trạng thái gateway: <a href="/healthz">/healthz</a></p></section>
+<p><strong>Mã nhúng:</strong> thay hostname và cổng bằng địa chỉ gateway trên mạng nội bộ.</p>
+<pre>&lt;script src="http://chatbot.internal:8080/widget.js" defer&gt;&lt;/script&gt;</pre>
+</main><script src="/widget.js" data-title="Trợ lý AI nội bộ" data-bot-id="default" data-suggestions='["Mã hỗ trợ khẩn cấp của DataPortal-MOCK là gì?","Kênh hỗ trợ đó tên là gì?"]' defer></script></body>
+</html>

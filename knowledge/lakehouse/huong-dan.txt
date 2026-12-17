@@ -1,0 +1,1 @@
+TÀI LIỆU GIẢ LẬP: Hệ thống Lakehouse-MOCK hỗ trợ quản lý dữ liệu. Mã tenant minh họa là LH-8264.

@@ -1,0 +1,104 @@
+{
+  "name": "EmbedChat - Echo Test",
+  "nodes": [
+    {
+      "id": "ce90029a-3444-4433-995e-668f27cd3374",
+      "name": "Web Chat Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "embed-chat-direct",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "typeVersion": 2,
+      "webhookId": "2ed5a6c4-e305-4051-ac5f-be059c1bdcad"
+    },
+    {
+      "id": "8996d85f-2a75-4ba6-9627-99ba99518372",
+      "name": "Validate Request",
+      "type": "n8n-nodes-base.code",
+      "position": [
+        240,
+        0
+      ],
+      "parameters": {
+        "jsCode": "const raw = $input.first().json.body;\nlet body = raw;\nif (typeof raw === 'string') {\n  try { body = JSON.parse(raw); } catch {\n    try { body = Object.fromEntries(new URLSearchParams(raw)); } catch { body = null; }\n  }\n}\nconst data = body && typeof body === 'object' && !Array.isArray(body) ? body : {};\nconst message = typeof data.message === 'string' ? data.message.trim() : '';\nconst sessionId = typeof data.sessionId === 'string' ? data.sessionId : '';\nconst botId = typeof data.botId === 'string' ? data.botId : 'default';\nconst requestId = typeof data.requestId === 'string' ? data.requestId : '';\nconst valid = Boolean(message && message.length <= 4000 && /^[a-zA-Z0-9_-]{16,100}$/.test(sessionId) && /^[a-zA-Z0-9_-]{1,80}$/.test(botId) && (!requestId || /^[a-zA-Z0-9_-]{16,100}$/.test(requestId)));\nif (!valid) return [{ json: { valid: false, ok: false, statusCode: 400, error: 'Dữ liệu yêu cầu không hợp lệ.' } }];\nreturn [{ json: { valid: true, message, sessionId, botId, requestId } }];"
+      },
+      "typeVersion": 2
+    },
+    {
+      "id": "996dedfc-2b10-4f87-880b-f908547fbb10",
+      "name": "Echo Reply",
+      "type": "n8n-nodes-base.code",
+      "position": [
+        480,
+        0
+      ],
+      "parameters": {
+        "jsCode": "const x = $input.first().json;\nif (!x.valid) return [{ json: { ok: false, statusCode: 400, error: x.error } }];\nreturn [{ json: { ok: true, answer: 'Webhook n8n hoạt động! Bạn vừa gửi: ' + x.message, sessionId: x.sessionId, requestId: x.requestId } }];"
+      },
+      "typeVersion": 2
+    },
+    {
+      "id": "869d4613-f073-404e-8acb-e2d446cff605",
+      "name": "Respond to Webhook",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "position": [
+        720,
+        0
+      ],
+      "parameters": {
+        "respondWith": "firstIncomingItem",
+        "options": {
+          "responseCode": "={{ $json.statusCode || 200 }}"
+        }
+      },
+      "typeVersion": 1.4
+    }
+  ],
+  "connections": {
+    "Web Chat Webhook": {
+      "main": [
+        [
+          {
+            "node": "Validate Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate Request": {
+      "main": [
+        [
+          {
+            "node": "Echo Reply",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Echo Reply": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

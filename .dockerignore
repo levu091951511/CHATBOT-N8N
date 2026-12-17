@@ -1,0 +1,16 @@
+.env
+.env.*
+tests
+workflows
+README.md
+compose.yaml
+.git
+
+db-init
+start.cmd
+start.ps1
+start.sh
+.gitignore
+
+knowledge
+__pycache__

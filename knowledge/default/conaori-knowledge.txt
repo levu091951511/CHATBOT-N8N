@@ -1,0 +1,188 @@
+KHO TRI THỨC SẢN PHẨM VÀ SHOP CONAORI
+Nguồn: Dữ liệu sản phẩm CoNaOri.xlsx, hai sheet Sản phẩm và Thông tin shop.
+Dữ liệu được thu thập từ website ngày 04/12/2026 theo ghi chú của bảng tính. Đây là dữ liệu tại thời điểm thu thập, không phải dữ liệu giá, khuyến mãi hoặc tồn kho thời gian thực.
+Thông tin thành phần và công dụng bên dưới phản ánh mô tả của website trong bảng tính; không phải kết luận kiểm nghiệm độc lập hoặc cam kết hiệu quả điều trị. Không có thông tin đầy đủ về SKU, tồn kho, hạn dùng, hướng dẫn sử dụng, chính sách giao hàng hoặc đổi trả. Trường thiếu hoặc chưa xác nhận được ghi rõ; không được hiểu là sản phẩm miễn phí, hết hàng hoặc có đặc tính chưa được xác minh.
+
+A. THÔNG TIN SHOP
+- Thương hiệu: CoNaOri
+- Công ty: Công ty Cổ phần Sản xuất và Thương mại C.N.O
+- Mã số thuế: 4601576370
+- Địa chỉ: Số 19, ngõ 17, phố Văn Cao, tổ 6, P. Đồng Quang, TP. Thái Nguyên
+- Hotline: 0976 057 862 · 0912 802 557 · 0975 738 738
+- Email: info@conaori.com
+- Website: https://conaori.com/
+- Shopee: shopee.vn/conaori8621
+- Tổng số sản phẩm: 13
+- Ngày thu thập: 04/12/2026
+- Ghi chú: Giá và thông tin lấy từ website tại ngày thu thập; web không ghi SKU, tồn kho, hạn dùng, hướng dẫn sử dụng.
+
+B. DANH MỤC SẢN PHẨM (13 MỤC)
+
+--- SẢN PHẨM 01 ---
+Tên sản phẩm: Dầu gội bồ kết & thảo dược CONAORI 250ml
+Nhóm: Dầu gội
+Dung tích: 250ml
+Giá gốc ghi nhận: 168.000 ₫
+Giá khuyến mãi ghi nhận: 150.000 ₫
+Mức giảm giá ghi nhận (làm tròn 2 chữ số thập phân): 10,71%
+Thành phần theo mô tả nguồn: Bồ kết, lá dâu, mần trầu, ngũ sắc, hoắc hương, kim ngân hoa, tinh dầu dừa, tinh dầu sả chanh, tinh dầu hương nhu (web ghi "...", có thể chưa đủ)
+Công dụng được mô tả trong nguồn: Làm sạch gàu, da đầu và tóc; giảm xơ rối, chẻ ngọn, gãy rụng; kích thích nang tóc; thông thoáng lỗ chân lông; tóc bóng mượt, chắc khỏe
+Ghi chú: Không sulfate, không silicone
+Link sản phẩm: https://conaori.com/shop/conaori/dau-goi-bo-ket-thao-duoc-conaori-250ml/
+Link ảnh: https://conaori.com/wp-content/uploads/2022/08/dau-goi-bo-ket-conaori-5-1-300x300.jpg
+
+--- SẢN PHẨM 02 ---
+Tên sản phẩm: Dầu gội bồ kết & thảo dược CONAORI 500ml
+Nhóm: Dầu gội
+Dung tích: 500ml
+Giá gốc ghi nhận: 280.000 ₫
+Giá khuyến mãi ghi nhận: 250.000 ₫
+Mức giảm giá ghi nhận (làm tròn 2 chữ số thập phân): 10,71%
+Thành phần theo mô tả nguồn: Bồ kết, lá dâu, mần trầu, ngũ sắc, hoắc hương, kim ngân hoa, tinh dầu dừa, tinh dầu sả chanh, tinh dầu hương nhu (web ghi "...", có thể chưa đủ)
+Công dụng được mô tả trong nguồn: Làm sạch gàu, da đầu và tóc; giảm xơ rối, chẻ ngọn, gãy rụng; kích thích nang tóc; thông thoáng lỗ chân lông
+Ghi chú: Không sulfate, không silicone
+Link sản phẩm: https://conaori.com/shop/conaori/dau-goi-bo-ket-thao-duoc-conaori-500ml/
+Link ảnh: https://conaori.com/wp-content/uploads/2022/08/dau-goi-bo-ket-conaori-2-2-300x300.jpg
+
+--- SẢN PHẨM 03 ---
+Tên sản phẩm: Kem ủ xả Thảo mộc tự nhiên CONAORI 250ml
+Nhóm: Kem ủ xả
+Dung tích: 250ml
+Giá gốc ghi nhận: 180.000 ₫
+Giá khuyến mãi ghi nhận: 160.000 ₫
+Mức giảm giá ghi nhận (làm tròn 2 chữ số thập phân): 11,11%
+Thành phần theo mô tả nguồn: Tinh dầu bưởi, chiết xuất nha đam, dầu Agra, dầu dừa, dầu olive, vitamin B5, vitamin E
+Công dụng được mô tả trong nguồn: Dưỡng ẩm da đầu và tóc; kích thích nang tóc; hạn chế xơ rối, chẻ ngọn, gãy rụng; tóc suôn mượt, bồng bềnh
+Ghi chú: Chưa có thông tin trong dữ liệu nguồn
+Link sản phẩm: https://conaori.com/shop/conaori/kem-u-xa-thao-moc-tu-nhien-conaori-250ml/
+Link ảnh: https://conaori.com/wp-content/uploads/2022/08/dau-goi-bo-ket-conaori-7-300x300.jpg
+
+--- SẢN PHẨM 04 ---
+Tên sản phẩm: Kem ủ xả Thảo mộc tự nhiên CONAORI 500ml
+Nhóm: Kem ủ xả
+Dung tích: 500ml
+Giá gốc ghi nhận: 291.000 ₫
+Giá khuyến mãi ghi nhận: 260.000 ₫
+Mức giảm giá ghi nhận (làm tròn 2 chữ số thập phân): 10,65%
+Thành phần theo mô tả nguồn: Tinh dầu bưởi, chiết xuất nha đam, dầu Agra, dầu dừa, dầu olive, vitamin B5, vitamin E
+Công dụng được mô tả trong nguồn: Dưỡng ẩm da đầu và tóc; kích thích nang tóc; giảm xơ rối, chẻ ngọn, gãy rụng; tóc suôn mượt, bồng bềnh
+Ghi chú: Chưa có đánh giá
+Link sản phẩm: https://conaori.com/shop/conaori/kem-u-xa-thao-moc-tu-nhien-conaori-500ml/
+Link ảnh: https://conaori.com/wp-content/uploads/2022/08/dau-goi-bo-ket-conaori-1-300x300.jpg
+
+--- SẢN PHẨM 05 ---
+Tên sản phẩm: Tinh dầu Bưởi Hương Nhu CoNaOri
+Nhóm: Tinh dầu
+Dung tích: Không ghi
+Giá gốc ghi nhận: 168.000 ₫
+Giá khuyến mãi ghi nhận: 150.000 ₫
+Mức giảm giá ghi nhận (làm tròn 2 chữ số thập phân): 10,71%
+Thành phần theo mô tả nguồn: Không liệt kê riêng (tinh dầu bưởi, hương nhu)
+Công dụng được mô tả trong nguồn: Giảm rụng tóc, kích thích mọc tóc, phục hồi tóc hư tổn
+Ghi chú: Web không ghi dung tích, cách dùng
+Link sản phẩm: https://conaori.com/shop/conaori/tinh-dau-buoi-huong-nhu-conaori/
+Link ảnh: https://conaori.com/wp-content/uploads/2022/08/dau-goi-bo-ket-conaori-3-300x300.jpg
+
+--- SẢN PHẨM 06 ---
+Tên sản phẩm: Sữa tắm SENCHA – 300ml
+Nhóm: Sữa tắm
+Dung tích: 300ml
+Giá gốc ghi nhận: 314.000 ₫
+Giá khuyến mãi ghi nhận: 280.000 ₫
+Mức giảm giá ghi nhận (làm tròn 2 chữ số thập phân): 10,83%
+Thành phần theo mô tả nguồn: Chiết xuất hoa sen, trà xanh, hoa hồng và thảo mộc (không có danh sách chi tiết)
+Công dụng được mô tả trong nguồn: Ngăn ngừa, giảm mụn lưng; tẩy tế bào chết; làm thơm và mềm mịn da
+Ghi chú: Hương dịu nhẹ
+Link sản phẩm: https://conaori.com/shop/conaori/sua-tam-sencha/
+Link ảnh: https://conaori.com/wp-content/uploads/2023/09/sua-tam-sencha-4-300x300.jpg
+
+--- SẢN PHẨM 07 ---
+Tên sản phẩm: Sữa tắm SENCHA mini
+Nhóm: Sữa tắm
+Dung tích: Không ghi
+Giá gốc ghi nhận: 50.000 ₫
+Giá khuyến mãi ghi nhận: Chưa có thông tin giá
+Mức giảm giá ghi nhận (làm tròn 2 chữ số thập phân): Không có dữ liệu mức giảm
+Thành phần theo mô tả nguồn: Chiết xuất hoa sen, trà xanh, hoa hồng và thảo mộc (không có danh sách chi tiết)
+Công dụng được mô tả trong nguồn: Ngăn ngừa, giảm mụn lưng; tẩy tế bào chết; làm thơm và mềm mịn da
+Ghi chú: Không có giá KM; tên ảnh gợi ý 50ml (chưa xác nhận)
+Link sản phẩm: https://conaori.com/shop/sua-tam/sua-tam-sencha-mini/
+Link ảnh: https://conaori.com/wp-content/uploads/2023/11/bo-sua-tam-sencha-50ml-11-300x300.jpg
+
+--- SẢN PHẨM 08 ---
+Tên sản phẩm: Set gội – xả du lịch 30ml
+Nhóm: Set du lịch
+Dung tích: 30ml
+Giá gốc ghi nhận: 45.000 ₫
+Giá khuyến mãi ghi nhận: 40.000 ₫
+Mức giảm giá ghi nhận (làm tròn 2 chữ số thập phân): 11,11%
+Thành phần theo mô tả nguồn: Bồ kết, lá dâu, mần trầu, ngũ sắc, hoắc hương, kim ngân hoa, tinh dầu dừa, sả chanh, hương nhu, tinh dầu bưởi (gộp cả gội và xả)
+Công dụng được mô tả trong nguồn: Làm sạch gàu, da đầu; giảm xơ rối, chẻ ngọn, gãy rụng; kích thích nang tóc; tóc bóng mượt
+Ghi chú: Bộ đôi gội + xả nhỏ gọn cho du lịch, công tác
+Link sản phẩm: https://conaori.com/shop/conaori/set-goi-xa-du-lich-30ml/
+Link ảnh: https://conaori.com/wp-content/uploads/2023/11/bo-goi-xa-du-lich-30ml-1-300x300.jpg
+
+--- SẢN PHẨM 09 ---
+Tên sản phẩm: Combo Dầu gội bồ kết & thảo dược & Kem ủ xả Thảo mộc tự nhiên Conaori 250ml
+Nhóm: Combo
+Dung tích: 250ml
+Giá gốc ghi nhận: 348.000 ₫
+Giá khuyến mãi ghi nhận: 310.000 ₫
+Mức giảm giá ghi nhận (làm tròn 2 chữ số thập phân): 10,92%
+Thành phần theo mô tả nguồn: Gồm dầu gội bồ kết & thảo dược + kem ủ xả thảo mộc
+Công dụng được mô tả trong nguồn: Công dụng của dầu gội và kem ủ xả
+Ghi chú: Web không ghi số lượng từng món
+Link sản phẩm: https://conaori.com/shop/conaori/combo-dau-goi-bo-ket-thao-duoc-kem-u-xa-thao-moc-tu-nhien-conaori-250ml/
+Link ảnh: https://conaori.com/wp-content/uploads/2022/08/dau-goi-bo-ket-conaori-5-1-300x300.jpg
+
+--- SẢN PHẨM 10 ---
+Tên sản phẩm: Combo Dầu gội bồ kết & thảo dược & Kem ủ xả Thảo mộc tự nhiên Conaori 500ml
+Nhóm: Combo
+Dung tích: 500ml
+Giá gốc ghi nhận: 572.000 ₫
+Giá khuyến mãi ghi nhận: 510.000 ₫
+Mức giảm giá ghi nhận (làm tròn 2 chữ số thập phân): 10,84%
+Thành phần theo mô tả nguồn: Gồm dầu gội bồ kết & thảo dược + kem ủ xả thảo mộc
+Công dụng được mô tả trong nguồn: Công dụng của dầu gội và kem ủ xả
+Ghi chú: Web không ghi số lượng từng món
+Link sản phẩm: https://conaori.com/shop/conaori/combo-dau-goi-bo-ket-thao-duoc-kem-u-xa-thao-moc-tu-nhien-conaori-500ml/
+Link ảnh: https://conaori.com/wp-content/uploads/2022/08/dau-goi-bo-ket-conaori-4-300x300.jpg
+
+--- SẢN PHẨM 11 ---
+Tên sản phẩm: Combo mua 2 tặng 1
+Nhóm: Combo
+Dung tích: Không ghi
+Giá gốc ghi nhận: 572.000 ₫
+Giá khuyến mãi ghi nhận: 510.000 ₫
+Mức giảm giá ghi nhận (làm tròn 2 chữ số thập phân): 10,84%
+Thành phần theo mô tả nguồn: Web không liệt kê sản phẩm trong combo
+Công dụng được mô tả trong nguồn: Công dụng của dầu gội và kem ủ xả
+Ghi chú: Cần hỏi shop món nào được tặng
+Link sản phẩm: https://conaori.com/shop/conaori/combo-mua-2-tang-1/
+Link ảnh: https://conaori.com/wp-content/uploads/2023/10/mua-1-tang-1-2-300x300.jpg
+
+--- SẢN PHẨM 12 ---
+Tên sản phẩm: Combo 2: Mua 1 tặng 1
+Nhóm: Combo
+Dung tích: Không ghi
+Giá gốc ghi nhận: 590.000 ₫
+Giá khuyến mãi ghi nhận: Chưa có thông tin giá
+Mức giảm giá ghi nhận (làm tròn 2 chữ số thập phân): Không có dữ liệu mức giảm
+Thành phần theo mô tả nguồn: Web không ghi rõ; tiêu đề trang nhắc dầu gội bồ kết và kem ủ xả
+Công dụng được mô tả trong nguồn: Công dụng của dầu gội và kem ủ xả
+Ghi chú: Không có giá KM
+Link sản phẩm: https://conaori.com/shop/conaori/combo-2-mua-1-tang-1/
+Link ảnh: https://conaori.com/wp-content/uploads/2023/10/mua-1-tang-1-1-300x300.jpg
+
+--- SẢN PHẨM 13 ---
+Tên sản phẩm: Bột rửa mặt thảo dược đông y Handmade
+Nhóm: Handmade
+Dung tích: Không ghi
+Giá gốc ghi nhận: Chưa có thông tin giá
+Giá khuyến mãi ghi nhận: Chưa có thông tin giá
+Mức giảm giá ghi nhận (làm tròn 2 chữ số thập phân): Không có dữ liệu mức giảm
+Thành phần theo mô tả nguồn: Không liệt kê (web ghi "100% thiên nhiên")
+Công dụng được mô tả trong nguồn: Làm sạch sâu lỗ chân lông, bụi bẩn, bã nhờn; hỗ trợ giảm mụn; theo web dùng được cho mọi loại da
+Ghi chú: Web không hiển thị giá; có bán sỉ cho spa
+Link sản phẩm: https://conaori.com/shop/handmade/bot-rua-mat-thao-duoc-dong-y-handmade/
+Link ảnh: https://conaori.com/wp-content/uploads/2024/06/bot-rua-mat-4-300x300.jpg

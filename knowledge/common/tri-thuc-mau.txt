@@ -1,0 +1,9 @@
+TÀI LIỆU GIẢ LẬP ĐỂ KIỂM THỬ RAG - KHÔNG PHẢI QUY ĐỊNH THỰC TẾ
+
+Dịch vụ minh họa DataPortal-MOCK:
+- Mã yêu cầu hỗ trợ khẩn cấp là MOCK-2719.
+- Khung giờ tiếp nhận yêu cầu thử nghiệm là 08:30 đến 17:30 từ thứ Hai đến thứ Sáu.
+- Người dùng gửi ticket qua kênh hỗ trợ nội bộ có tên Desk-MOCK.
+- Khi yêu cầu khẩn cấp, ghi mã MOCK-2719 trong tiêu đề ticket và mô tả vấn đề.
+
+Tài liệu chỉ dùng để xác minh chatbot truy xuất nội dung từ kho tri thức, không áp dụng cho hệ thống thật.
